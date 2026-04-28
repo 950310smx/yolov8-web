@@ -23,7 +23,7 @@ tensorboard>=2.4.1
 
 # Plotting ------------------------------------
 pandas>=1.1.4
-seaborn>=0.11.0
+seaborn>=0.13.2
 
 # Streamlit app -------------------------------
 # 显式使用较新的 Streamlit 版本，以避免对 imghdr 等已移除标准库模块的依赖
