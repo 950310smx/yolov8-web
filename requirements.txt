@@ -3,7 +3,7 @@
 
 # Base ----------------------------------------
 matplotlib>=3.2.2
-numpy>=1.18.5
+numpy>=2.0.2
 # 云端环境使用无 GUI 版 OpenCV，避免不必要的依赖冲突
 opencv-python-headless>=4.6.0
 Pillow>=7.1.2
