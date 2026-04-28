@@ -2,7 +2,7 @@
 # Usage: pip install -r requirements.txt
 
 # Base ----------------------------------------
-matplotlib>=3.2.2
+matplotlib>=3.9.4
 numpy>=1.18.5
 # 云端环境使用无 GUI 版 OpenCV，避免不必要的依赖冲突
 opencv-python-headless>=4.6.0
